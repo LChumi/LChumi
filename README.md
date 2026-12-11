@@ -1,183 +1,93 @@
-# 👋 Hi, I'm Luis Chumi
+<h1 align="center">Hi, I'm Luis Chumi 👋</h1>
+<h3 align="center">Backend-focused Full Stack Developer · Java · Spring Boot · Angular</h3>
 
-### Full Stack Developer | Java • Spring Boot • Angular
+<p align="center">
+  Based in Ecuador 🇪🇨 · I build and deploy business web applications, automate processes<br>
+  and design services that are easy to maintain.
+</p>
 
-Software developer from Ecuador focused on building scalable web applications, automating processes, and designing maintainable software architectures.
-
-I enjoy turning business requirements into efficient solutions using modern backend and frontend technologies.
+<p align="center">
+  <a href="https://www.linkedin.com/in/LChumi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:luischumi.9@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://twitter.com/luis_chumi"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+</p>
 
 ---
 
-## 🚀 About Me
+## 🧭 What I do
 
-- ☕ Specialized in backend development with Spring Boot.
-- 🅰️ Building modern web applications with Angular.
-- 🐳 Experience deploying applications with Docker and containerized environments.
-- 🔒 Currently improving my knowledge in application security and software architecture.
-- ⚡ Passionate about automation and process optimization.
-- 🌱 Continuously learning new technologies and development best practices.
+I take a business requirement (logistics, notifications, internal processes) and turn it into a working system: REST API, database, UI, containers and deployment.
+
+- ☕ **Backend:** Spring Boot APIs, Spring Security, scheduled jobs, email and notification services
+- 🅰️ **Frontend:** Angular + TypeScript dashboards and forms
+- 🐳 **Deployment:** Docker / Docker Compose, Nginx, GitHub Actions
+- ⚙️ **Architecture:** microservices with centralized configuration and service discovery
+
+## 🌱 Right now
+
+- 🔒 Deepening application security (OAuth2, JWT, Keycloak)
+- 📨 Event-driven communication between services (Kafka / RabbitMQ)
+- 🧪 Writing better tests (JUnit 5, Mockito, Testcontainers)
+- ☁️ Cloud-native deployment practices
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Backend
+**Backend**
+<br>
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,python" />
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,python" />
-</p>
+**Frontend**
+<br>
+<img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,tailwind" />
 
-- Java
-- Spring Boot
-- Spring Security
-- Spring Data JPA
-- REST APIs
-- Microservices
-- Scheduled Tasks (Cron Jobs)
-- Email Services & Integrations
+**Databases**
+<br>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" />
 
-### Frontend
+**DevOps & Tools**
+<br>
+<img src="https://skillicons.dev/icons?i=docker,git,githubactions,nginx,linux" />
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css" />
-</p>
-
-- Angular
-- TypeScript
-- PrimeNG
-- TailwindCSS
-- Responsive Design
-
-### Databases
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb" />
-</p>
-
-- PostgreSQL
-- MongoDB
-- Oracle Database
-
-### DevOps & Tools
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,git,githubactions,nginx" />
-</p>
-
-- Docker
-- Docker Compose
-- GitHub Actions
-- Nginx
-- Git
-
-### Mobile & Other Technologies
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,django" />
-</p>
-
-- Flutter
-- Django
-
----
-
-## 💡 What I'm Currently Learning
-
-- Application Security
-- Distributed Systems
-- Cloud-Native Architectures
-- Event-Driven Microservices
-- Software Design Patterns
+**Also used:** Oracle Database · PrimeNG · Flutter · Django
 
 ---
 
 ## 📌 Featured Projects
 
-### 🚚 Logistics & Process Automation
-Development of business solutions focused on workflow automation, process tracking, and operational efficiency.
+<!-- Replace each entry with a REAL repo link, a one-line result and the stack used. -->
 
-### 🏢 Enterprise Applications
-Design and implementation of scalable systems using Spring Boot, Angular, Docker, and relational databases.
-
-### 📧 Email & Notification Services
-Building reusable services for email delivery, HTML templates, attachments, and automated notifications.
-
-### ⚙️ Microservices Ecosystem
-Working with independent services, centralized configuration, service discovery, and containerized deployments.
+| Project | What it does | Stack |
+|---|---|---|
+| [**docker-db-setup**](https://github.com/LChumi/docker-db-setup) | Docker Compose setup for PostgreSQL, MySQL and MongoDB with persistent volumes, `.env` credentials and custom Postgres config. | Docker · PostgreSQL · MySQL · MongoDB |
+| [**project-name**](https://github.com/LChumi/REPO) | One sentence: problem it solves + measurable result (e.g. "cut manual tracking time by X%"). | Spring Boot · Angular · PostgreSQL |
+| [**email-service**](https://github.com/LChumi/REPO) | Reusable service for HTML templates, attachments and scheduled notifications. | Spring Boot · JavaMail · Cron |
+| [**microservices-demo**](https://github.com/LChumi/REPO) | Config server, service discovery and API gateway running with Docker Compose. | Spring Cloud · Docker |
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Stats
 
-<div align="center">
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lchumi&show_icons=true&theme=dracula&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lchumi&layout=compact&theme=dracula" />
+</p>
 
-<img src="https://github-readme-stats.vercel.app/api?username=lchumi&show_icons=true&theme=dracula&count_private=true" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lchumi&layout=compact&theme=dracula" height="170"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=lchumi&theme=dracula" height="170"/>
-
-</div>
-
----
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com?user=lchumi&theme=dracula" />
+</p>
 
 ## 🐍 Contribution Activity
 
 ![github contribution grid snake animation](https://raw.githubusercontent.com/LChumi/LChumi/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
-
 ![github contribution grid snake animation](https://raw.githubusercontent.com/LChumi/LChumi/output/github-contribution-grid-snake.svg#gh-light-mode-only)
-
----
-
-## 📈 Development Focus
-
-```text
-Backend Development      ████████████████████ 90%
-Spring Ecosystem         ████████████████████ 90%
-Angular                  ██████████████████░ 85%
-Docker & DevOps          ████████████████░░░ 80%
-Database Design          ████████████████░░░ 80%
-Microservices            ███████████████░░░░ 75%
-Python                   ████████████░░░░░░░ 60%
-Flutter                  ██████████░░░░░░░░░ 50%
-```
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/LChumi/" target="_blank">
-  <img src="https://skillicons.dev/icons?i=linkedin" height="50" />
-</a>
-
-<a href="mailto:luischumi.9@gmail.com">
-  <img src="https://skillicons.dev/icons?i=gmail" height="50" />
-</a>
-
-<a href="https://twitter.com/luis_chumi" target="_blank">
-  <img src="https://skillicons.dev/icons?i=twitter" height="50" />
-</a>
-
-</div>
 
 ---
 
 ## 📫 Contact
 
-- Email: **luischumi.9@gmail.com**
-- LinkedIn: **linkedin.com/in/LChumi**
-- GitHub: **github.com/LChumi**
+- ✉️ luischumi.9@gmail.com
+- 💼 [linkedin.com/in/LChumi](https://www.linkedin.com/in/LChumi/)
 
----
-
-> “First solve the problem. Then write the code.” – John Johnson
-
-⭐ Feel free to explore my repositories and connect with me.
+> "First solve the problem. Then write the code." – John Johnson
